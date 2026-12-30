@@ -2,7 +2,7 @@
 
 
 
-### 1\. Project Overview
+###  Project Overview
 
 
 
@@ -14,7 +14,7 @@ The objective is to use data analytics to identify business trends and provide r
 
 
 
-### 2\. Business Problem
+###  Business Problem
 
 
 
@@ -22,7 +22,7 @@ Management needs to understand which products and geographical regions contribut
 
 
 
-### 3\. Tools Used
+###  Tools Used
 
 
 
@@ -38,7 +38,7 @@ Management needs to understand which products and geographical regions contribut
 
 
 
-### 4\. Analytical Process
+###  Analytical Process
 
 
 
@@ -72,7 +72,7 @@ Python and pandas were used to:
 
 
 
-### 5\. Key Findings
+###  Key Findings
 
 
 
@@ -90,7 +90,7 @@ Python and pandas were used to:
 
 
 
-### 6\. Recommendations
+###  Recommendations
 
 
 
@@ -105,14 +105,20 @@ Python and pandas were used to:
 \- Continue monitoring sales performance to support evidence-based decisions.
 
 
+### Project Structure
 
-### 7\. Conclusion
+SQL Queries: SQL scripts used for analysis.
 
+Python Analysis: Jupyter Notebook containing the analysis.
 
+Visualisations: Charts generated during the project.
 
-The project demonstrates how SQL and Python can be used together to analyse sales data, identify business performance patterns and communicate actionable recommendations.
+Final Report: Summary of findings and recommendations.
 
+### Author
 
+Idele David
 
-\*\*Note:\*\* The dataset used in this project is simulated for educational and portfolio purposes.
+Mechanical Engineer | Aspiring Data Analyst
 
+GitHub Profile
